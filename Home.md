@@ -4,7 +4,7 @@ This demo is a PureMVC port of the [TodoMVC Project](http://todomvc.com), a Java
 NOTE: Some browsers may not render the checkboxes, delete buttons, and/or other UI controls properly. This is a result of the standard provided TodoMVC project template, and the same strange browser artifacts appear on most of the 'Stable' apps listed there. The screenshot below was taken in Safari on a Mac.  
 
 * [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/JS/Demo_JS_TodoMVC/&desc=PureMVC%20JavaScript%20Demo:%20TodoMVC)
-* [Discussion](http://forums.puremvc.org/index.php?topic=1638.0)
+* [Discussion](http://forums.puremvc.org/index.php?topic=2049.0)
 
 ## Screenshot
 ![PureMVC JavaScript Demo: TodoMVC](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-TodoMVC.png)
