@@ -1,4 +1,4 @@
-## [PureMVC](http://puremvc.github.com/) [JavaScript](https://github.com/PureMVC/puremvc-js-multicore-framework/wiki) Demo - Todo MVC
+## [PureMVC](http://puremvc.github.com/) [JavaScript](https://github.com/PureMVC/puremvc-js-multicore-framework/wiki) Demo - TodoMVC
 This demo is a PureMVC port of the [TodoMVC Project](http://todomvc.com), a JavaScript application framework comparison demo. Given a standard html template, css, and a plain vanilla JavaScript reference app (no framework), developers are challenged to produce implementations base upon their favorite framework. 
 
 NOTE: Some browsers may not render the checkboxes, delete buttons, and/or other UI controls properly. This is a result of the standard provided TodoMVC project template, and the same strange browser artifacts appear on most of the 'Stable' apps listed there. The screenshot below was taken in Safari on a Mac.  
