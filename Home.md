@@ -7,7 +7,7 @@ NOTE: Some browsers may not render the checkboxes, delete buttons, and/or other 
 * [Discussion](http://forums.puremvc.org/index.php?topic=1638.0)
 
 ## Screenshot
-![PureMVC JavaScript Demo: TodoMVC](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-BoxSplash.png)
+![PureMVC JavaScript Demo: TodoMVC](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-TodoMVC.png)
 
 ## Status
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-js-demo-todomvc/blob/master/version.txt)
